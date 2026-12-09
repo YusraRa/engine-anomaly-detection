@@ -45,14 +45,10 @@ These matter for interpreting the numbers above:
 - **Labels are available.** Because the training engines run to failure, remaining useful life (RUL) can be computed exactly for every cycle. The natural next step is to evaluate against it (detection lead time, false-alarm rate on early-life cycles) instead of relying on a hand-built unsupervised score.
 - Scaler and detectors were fit on all 100 engines, with no held-out engines. Only FD001 (one condition, one fault mode) was used.
 
-## Report
-
-The full project report is [report.pdf](report.pdf). It was written from an earlier run, so some numbers differ (for example LOF with 15 neighbors, a 0.63 validation score, and 12 sensors removed where the code removes 6). The notebook's numbers above are final.ject report is [report.pdf](report.pdf). It was written from an earlier run, so some numbers differ (for example LOF with 15 neighbors, a 0.63 validation score, and 12 sensors removed where the code removes 6). The notebook's numbers above are final.
-
 ## How to run
 
 Python 3 with `numpy`, `pandas`, `scikit-learn`, `matplotlib` (see `requirements.txt`). Place the data file as above and run `engine_anomaly_detection.ipynb` top to bottom (CPU, a few minutes).
 
 ## Team
 
-Team project by **Haya Abo Salook**, **Shahd Jaber** and **Yusra Rayyan**. All three contributed to the code, the analysis and the report.
+Team project by **Haya Abo Salook**, **Shahd Jaber** and **Yusra Rayyan**. All three contributed to the code and the analysis.
